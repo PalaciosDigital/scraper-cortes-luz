@@ -306,6 +306,23 @@
   "estado_origen": "1PR"
  },
  {
+  "provincia": "AZUAY",
+  "canton": "Santa Isabel",
+  "alimentador": "0500140V02",
+  "fecha": "2026-12-07",
+  "dia": "Lunes",
+  "horario": "10:00 a 14:00",
+  "tipo_trabajo": "Cambio de poste de medio voltaje",
+  "zona_cortes": "0500140V02",
+  "sectores": "Shamanga",
+  "cantones": [
+   "Santa Isabel"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40406",
+  "estado_origen": "1PR"
+ },
+ {
   "provincia": "MORONA SANTIAGO",
   "canton": "Morona",
   "alimentador": "0500210V08",
