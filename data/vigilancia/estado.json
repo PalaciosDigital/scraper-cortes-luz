@@ -203,12 +203,12 @@
     "https://extranet.centrosur.gob.ec/PartesDiario/gob.ec.webtrabajosprogramados": {
      "estado": "ok",
      "formato": "centrosur_tabla",
-     "sha256": "93c700ba172866e132ecf895c85c73d3ab73be278673c8d0c5eacbd2365e82b7",
-     "visto_en": "2026-12-03",
-     "registros": 31,
-     "filas_fuente": 39,
+     "sha256": "e9bb7880f7976467d3410ea9245a6f968626bad70d125b06e58c69a98a3bcd8e",
+     "visto_en": "2026-12-04",
+     "registros": 20,
+     "filas_fuente": 29,
      "excluidas": 0,
-     "sin_canton": 8
+     "sin_canton": 9
     }
    },
    "inicializada": true,
@@ -393,8 +393,8 @@
    "vacia": null
   }
  },
- "dataset_sha256": "93c700ba172866e132ecf895c85c73d3ab73be278673c8d0c5eacbd2365e82b7",
+ "dataset_sha256": "e9bb7880f7976467d3410ea9245a6f968626bad70d125b06e58c69a98a3bcd8e",
  "rechazado_sha256": "42c510a75fcf6dd62f582a407f59beb39df8449425e818c6bc70076000fc498a",
- "dataset_registros": 31,
+ "dataset_registros": 20,
  "pendiente_aprobacion": true
 }
