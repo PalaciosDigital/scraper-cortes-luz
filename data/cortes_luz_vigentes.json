@@ -867,5 +867,143 @@
   "distribuidora": "CentroSur",
   "consignacion": "40427",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V02",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "08:30 a 10:30",
+  "tipo_trabajo": "Mantenimiento correctivo bajo voltaje",
+  "zona_cortes": "0500040V02",
+  "sectores": "Calle Vieja y Del Cabogán - poste 268131",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40352",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500020S05",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "09:00 a 09:40",
+  "tipo_trabajo": "Mejora de redes medio voltaje",
+  "zona_cortes": "0500020S05",
+  "sectores": "Calle Agustín Cueva Vallejo y Av. 12 de Abril",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40450",
+  "estado_origen": "1PC"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V02",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "10:30 a 12:30",
+  "tipo_trabajo": "Mantenimiento correctivo bajo voltaje",
+  "zona_cortes": "0500040V02",
+  "sectores": "Calle Vieja y del Silbán - poste 268057",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40354",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V04",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "13:00 a 15:30",
+  "tipo_trabajo": "Mantenimiento correctivo bajo voltaje",
+  "zona_cortes": "0500040V04",
+  "sectores": "Combate de Pungol y Combate de Pangor - postes 50403 y 50404",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40355",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "Azogues - Biblián",
+  "alimentador": "0500090V01",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "09:00 a 12:00",
+  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
+  "zona_cortes": "0500090V01",
+  "sectores": "Biblián",
+  "cantones": [
+   "Azogues",
+   "Biblián"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40371",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "Azogues - Biblián",
+  "alimentador": "0500090V01",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "12:30 a 15:30",
+  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
+  "zona_cortes": "0500090V01",
+  "sectores": "Biblián",
+  "cantones": [
+   "Azogues",
+   "Biblián"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40372",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T03",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "08:30 a 12:00",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500500T03",
+  "sectores": "La Troncal Cabecera Cantonal Calle Heroes de Paquisha y Tercera SUR_TRAFO.COD.36039",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40422",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T03",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "12:30 a 15:30",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500500T03",
+  "sectores": "La Troncal Cabecera Cantonal Calle Heroes de Paquisha y Tercera SUR_TRAFO.COD.36078",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40430",
+  "estado_origen": "1PR"
  }
 ]
