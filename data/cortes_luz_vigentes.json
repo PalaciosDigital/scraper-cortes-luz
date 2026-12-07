@@ -850,5 +850,22 @@
   "distribuidora": "CentroSur",
   "consignacion": "40426",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T03",
+  "fecha": "2026-12-09",
+  "dia": "Miércoles",
+  "horario": "13:30 a 15:30",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500500T03",
+  "sectores": "La Troncal Cabecera Cantonal Avenida Alfonso Andrade Via Pancho Negro Transformador 22061",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40427",
+  "estado_origen": "1PR"
  }
 ]
