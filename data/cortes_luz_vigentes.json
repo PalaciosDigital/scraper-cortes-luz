@@ -138,6 +138,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500030V01",
+  "fecha": "2026-12-07",
+  "dia": "Lunes",
+  "horario": "10:30 a 15:00",
+  "tipo_trabajo": "Desbroce de vegetación medio voltaje",
+  "zona_cortes": "0500030V01",
+  "sectores": "Santa Ana Zhidmad",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40453",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500040V07",
   "fecha": "2026-12-07",
   "dia": "Lunes",
@@ -648,6 +665,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500080V04",
+  "fecha": "2026-12-09",
+  "dia": "Miércoles",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Mejora de redes medio voltaje",
+  "zona_cortes": "0500080V04",
+  "sectores": "Centro Valle",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40457",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500080V05",
   "fecha": "2026-12-09",
   "dia": "Miércoles",
@@ -699,6 +733,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500070V01",
+  "fecha": "2026-12-09",
+  "dia": "Miércoles",
+  "horario": "10:00 a 14:00",
+  "tipo_trabajo": "Mantenimiento correctivo medio voltaje",
+  "zona_cortes": "0500070V01",
+  "sectores": "Calle Los Tronquitos y Eloy Monje",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40449",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500040V04",
   "fecha": "2026-12-09",
   "dia": "Miércoles",
@@ -712,6 +763,40 @@
   "distribuidora": "CentroSur",
   "consignacion": "40349",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V07",
+  "fecha": "2026-12-09",
+  "dia": "Miércoles",
+  "horario": "11:00 a 13:00",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500040V07",
+  "sectores": "Sector de la iglesia San Marcial de Chiquintad - poste 320593 - parroquia Chiquintad - Cuenca",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40454",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V07",
+  "fecha": "2026-12-09",
+  "dia": "Miércoles",
+  "horario": "13:00 a 15:00",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500040V07",
+  "sectores": "Poste 214349 - parroquia Chiquintad - Cuenca",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40455",
+  "estado_origen": "1EM"
  },
  {
   "provincia": "AZUAY",
@@ -905,6 +990,57 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500070V03",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "09:00 a 12:00",
+  "tipo_trabajo": "Mejora de redes medio voltaje",
+  "zona_cortes": "0500070V03",
+  "sectores": "Poste 598496 - parroquia Llacao - Cuenca",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40405",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500030V04",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Mejora de redes medio voltaje",
+  "zona_cortes": "0500030V04",
+  "sectores": "Paseo de los Cañaris y Pumapungo",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40458",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500170V03",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Reubicación de poste medio voltaje",
+  "zona_cortes": "0500170V03",
+  "sectores": "Camino a Racar",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40463",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500040V02",
   "fecha": "2026-12-10",
   "dia": "Jueves",
@@ -922,6 +1058,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500170V03",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "12:00 a 16:00",
+  "tipo_trabajo": "Cambio de postes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500170V03",
+  "sectores": "Calle César Andrade",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40470",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500040V04",
   "fecha": "2026-12-10",
   "dia": "Jueves",
@@ -934,6 +1087,23 @@
   ],
   "distribuidora": "CentroSur",
   "consignacion": "40355",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500030V02",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "14:00 a 15:30",
+  "tipo_trabajo": "Cambio de transformador",
+  "zona_cortes": "0500030V02",
+  "sectores": "Guadalajara y Julio Tenorio Lasso - parroquia Monay - Cuenca",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40456",
   "estado_origen": "1PR"
  },
  {
