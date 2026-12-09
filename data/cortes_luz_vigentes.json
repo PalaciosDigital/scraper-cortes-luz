@@ -2,363 +2,6 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
-  "alimentador": "0500030V02",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "08:30 a 10:30",
-  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
-  "zona_cortes": "0500030V02",
-  "sectores": "ORFEO Y AV. CUMANDA 883 - poste 22452",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40343",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500040V07",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "09:00 a 11:00",
-  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
-  "zona_cortes": "0500040V07",
-  "sectores": "Sector de la plaza central de Checa - poste 368350 - parroquia Checa - Cuenca",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40433",
-  "estado_origen": "1EM"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500070V03",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "09:00 a 12:00",
-  "tipo_trabajo": "Cambio de estructuras bajo voltaje/medio voltaje",
-  "zona_cortes": "0500070V03",
-  "sectores": "Poste 216501R1 - parroquia Sidcay - Cuenca SECTOR BIBIN",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40429",
-  "estado_origen": "1EM"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500170V01",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "09:00 a 13:00",
-  "tipo_trabajo": "Cambio de transformador",
-  "zona_cortes": "0500170V01",
-  "sectores": "Av. Ordoñez Lasso y del Culantro",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40393",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500170V01",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "09:00 a 13:00",
-  "tipo_trabajo": "Cambio de transformador",
-  "zona_cortes": "0500170V01",
-  "sectores": "Calle del Tejar y David Cordero C",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40440",
-  "estado_origen": "1PC"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500050V02",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "09:00 a 13:00",
-  "tipo_trabajo": "Mejora de redes medio voltaje",
-  "zona_cortes": "0500050V02",
-  "sectores": "Los Naranjos y los Robles",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40445",
-  "estado_origen": "2EI"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500080V03",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "10:00 a 14:00",
-  "tipo_trabajo": "Cambio de poste de bajo voltaje",
-  "zona_cortes": "0500080V03",
-  "sectores": "Tarqui - Chilcatotora",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40407",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500170V04",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "10:00 a 14:00",
-  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
-  "zona_cortes": "0500170V04",
-  "sectores": "De los Cerezos y Av. Ordoñez Lasso",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40482",
-  "estado_origen": "1LE"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500040V02",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "10:30 a 12:30",
-  "tipo_trabajo": "Mantenimiento correctivo bajo voltaje",
-  "zona_cortes": "0500040V02",
-  "sectores": "Av. de la Independencia - poste 384854",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40347",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500040V07",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "11:00 a 13:00",
-  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
-  "zona_cortes": "0500040V07",
-  "sectores": "Sector de la plaza central de Checa - poste 356229 - parroquia Checa - Cuenca",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40434",
-  "estado_origen": "1EM"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500040V07",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "13:00 a 15:00",
-  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
-  "zona_cortes": "0500040V07",
-  "sectores": "Camino a Chiquintad - poste 213465 - parroquia Checa - Cuenca",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40435",
-  "estado_origen": "1EM"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500030V05",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "13:00 a 15:30",
-  "tipo_trabajo": "Mantenimiento correctivo bajo voltaje",
-  "zona_cortes": "0500030V05",
-  "sectores": "Av. Yana Urco y Río Malacatus - poste 453343R1",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40346",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Girón",
-  "alimentador": "0500140V03",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "10:00 a 14:00",
-  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
-  "zona_cortes": "0500140V03",
-  "sectores": "Via San Gerardo-chumblin",
-  "cantones": [
-   "Girón"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40387",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Gualaceo",
-  "alimentador": "0500150V03",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "09:00 a 12:00",
-  "tipo_trabajo": "Mejora de redes bajo voltaje/medio voltaje",
-  "zona_cortes": "0500150V03",
-  "sectores": "Sondeleg",
-  "cantones": [
-   "Gualaceo"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40417",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Santa Isabel",
-  "alimentador": "0500140V02",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "08:00 a 12:00",
-  "tipo_trabajo": "Cambio de transformador",
-  "zona_cortes": "0500140V02",
-  "sectores": "La Jarata",
-  "cantones": [
-   "Santa Isabel"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40443",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Santa Isabel",
-  "alimentador": "0500140V05",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "11:00 a 15:00",
-  "tipo_trabajo": "Cambio de poste de medio voltaje",
-  "zona_cortes": "0500140V05",
-  "sectores": "Calle 24 Mayo - Sector Las Monjas",
-  "cantones": [
-   "Santa Isabel"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40408",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "CAÑAR",
-  "canton": "La Troncal",
-  "alimentador": "0500500T03",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "08:30 a 12:30",
-  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
-  "zona_cortes": "0500500T03",
-  "sectores": "La Troncal Av. Alfonso Andrade - Junto a Coca Cola",
-  "cantones": [
-   "La Troncal"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40382",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "CAÑAR",
-  "canton": "La Troncal",
-  "alimentador": "0500500T03",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "13:30 a 15:30",
-  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
-  "zona_cortes": "0500500T03",
-  "sectores": "La Troncal Av. Alfonso Andrade",
-  "cantones": [
-   "La Troncal"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40383",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "MORONA SANTIAGO",
-  "canton": "Limón Indanza",
-  "alimentador": "0500230T02",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "09:00 a 13:00",
-  "tipo_trabajo": "Cambio de postes bajo voltaje/medio voltaje",
-  "zona_cortes": "0500230T02",
-  "sectores": "Av. 12 de Diciembre Via Limón Plan de Milagro Sector Bodega de la Pepsi - Parroquia General Plaza",
-  "cantones": [
-   "Limón Indanza"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40401",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "MORONA SANTIAGO",
-  "canton": "Limón Indanza",
-  "alimentador": "0500230T01",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "14:00 a 16:00",
-  "tipo_trabajo": "Reubicación de poste bajo voltaje",
-  "zona_cortes": "0500230T01",
-  "sectores": "Guayaquil Chico - Parroquia General Plaza",
-  "cantones": [
-   "Limón Indanza"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40403",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "MORONA SANTIAGO",
-  "canton": "Morona",
-  "alimentador": "0500210V03",
-  "fecha": "2026-12-08",
-  "dia": "Martes",
-  "horario": "09:00 a 13:00",
-  "tipo_trabajo": "Mantenimiento correctivo medio voltaje",
-  "zona_cortes": "0500210V03",
-  "sectores": "Juan de la Cruz y Av. De la Ciudad",
-  "cantones": [
-   "Morona"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40404",
-  "estado_origen": "1EM"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
   "alimentador": "0500050V09",
   "fecha": "2026-12-09",
   "dia": "Miércoles",
@@ -563,6 +206,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500030V01",
+  "fecha": "2026-12-09",
+  "dia": "Miércoles",
+  "horario": "13:00 a 15:00",
+  "tipo_trabajo": "Mantenimiento correctivo medio voltaje",
+  "zona_cortes": "0500030V01",
+  "sectores": "Quingeo",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40508",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500040V04",
   "fecha": "2026-12-09",
   "dia": "Miércoles",
@@ -593,6 +253,23 @@
   "distribuidora": "CentroSur",
   "consignacion": "40399",
   "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500070V01",
+  "fecha": "2026-12-09",
+  "dia": "Miércoles",
+  "horario": "14:00 a 18:00",
+  "tipo_trabajo": "Cambio de transformador",
+  "zona_cortes": "0500070V01",
+  "sectores": "Calle Sargento Segundo Chimborazo Talahua y Cordillera del Cóndor - Machángara",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40502",
+  "estado_origen": "1PC"
  },
  {
   "provincia": "AZUAY",
@@ -803,6 +480,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500030V01",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Mantenimiento correctivo medio voltaje",
+  "zona_cortes": "0500030V01",
+  "sectores": "El despacho del Valle",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40484",
+  "estado_origen": "2EI"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500040V07",
   "fecha": "2026-12-10",
   "dia": "Jueves",
@@ -849,6 +543,23 @@
   ],
   "distribuidora": "CentroSur",
   "consignacion": "40470",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500030V03",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "13:00 a 15:00",
+  "tipo_trabajo": "Cambio de estructuras bajo voltaje/medio voltaje",
+  "zona_cortes": "0500030V03",
+  "sectores": "Luis Moreno Mora y Nicanor Aguilar",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40496",
   "estado_origen": "1LE"
  },
  {
@@ -1026,6 +737,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500030V01",
+  "fecha": "2026-12-11",
+  "dia": "Viernes",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Mejora de redes medio voltaje",
+  "zona_cortes": "0500030V01",
+  "sectores": "Santa Catalina",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40483",
+  "estado_origen": "2EI"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500070V03",
   "fecha": "2026-12-11",
   "dia": "Viernes",
@@ -1039,6 +767,23 @@
   "distribuidora": "CentroSur",
   "consignacion": "40489",
   "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500120V01",
+  "fecha": "2026-12-11",
+  "dia": "Viernes",
+  "horario": "10:00 a 14:00",
+  "tipo_trabajo": "Cambio de transformador",
+  "zona_cortes": "0500120V01",
+  "sectores": "El Descanso",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40490",
+  "estado_origen": "1PC"
  },
  {
   "provincia": "AZUAY",
@@ -1106,6 +851,23 @@
   ],
   "distribuidora": "CentroSur",
   "consignacion": "40431",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "MORONA SANTIAGO",
+  "canton": "Morona",
+  "alimentador": "0500210V07",
+  "fecha": "2026-12-11",
+  "dia": "Viernes",
+  "horario": "13:30 a 17:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500210V07",
+  "sectores": "Comuna Grande",
+  "cantones": [
+   "Morona"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40485",
   "estado_origen": "1PR"
  }
 ]
