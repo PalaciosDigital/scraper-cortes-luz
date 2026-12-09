@@ -803,6 +803,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500040V07",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "09:30 a 12:30",
+  "tipo_trabajo": "Optimización de tranformador",
+  "zona_cortes": "0500040V07",
+  "sectores": "Vía Checa Chiquintad - poste 259372 - parroquia Hermano Miguel - Cuenca",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40486",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500040V02",
   "fecha": "2026-12-10",
   "dia": "Jueves",
@@ -941,6 +958,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500040V02",
+  "fecha": "2026-12-11",
+  "dia": "Viernes",
+  "horario": "08:30 a 10:30",
+  "tipo_trabajo": "Mantenimiento correctivo bajo voltaje",
+  "zona_cortes": "0500040V02",
+  "sectores": "Av. Gil Ramírez Dávalos - frente a Primax - poste de trabajo 264541 - transformador en poste 250104",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40477",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500120V01",
   "fecha": "2026-12-11",
   "dia": "Viernes",
@@ -971,6 +1005,40 @@
   "distribuidora": "CentroSur",
   "consignacion": "40452",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500170V03",
+  "fecha": "2026-12-11",
+  "dia": "Viernes",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Mejora de redes medio voltaje",
+  "zona_cortes": "0500170V03",
+  "sectores": "Calle sin nombre y Av. Manuel Antonio Muñoz Borrero",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40468",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500070V03",
+  "fecha": "2026-12-11",
+  "dia": "Viernes",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje",
+  "zona_cortes": "0500070V03",
+  "sectores": "Sector Pueblo Viejo - poste 520545 - parroquia Sidcay - Cuenca",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40489",
+  "estado_origen": "1EM"
  },
  {
   "provincia": "AZUAY",
