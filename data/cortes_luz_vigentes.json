@@ -155,6 +155,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500040V07",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "11:15 a 15:00",
+  "tipo_trabajo": "Desbroce de vegetación medio voltaje",
+  "zona_cortes": "0500040V07",
+  "sectores": "Checa - Cuenca",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40538",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500170V03",
   "fecha": "2026-12-10",
   "dia": "Jueves",
@@ -167,6 +184,23 @@
   ],
   "distribuidora": "CentroSur",
   "consignacion": "40470",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500170V03",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "12:45 a 16:45",
+  "tipo_trabajo": "Cambio de postes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500170V03",
+  "sectores": "Camino a Racar",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40539",
   "estado_origen": "1LE"
  },
  {
@@ -276,6 +310,23 @@
  {
   "provincia": "CAÑAR",
   "canton": "La Troncal",
+  "alimentador": "0500500T06",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "12:00 a 18:00",
+  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
+  "zona_cortes": "0500500T06",
+  "sectores": "La Troncal Sector Paso Lateral",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40503",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
   "alimentador": "0500500T03",
   "fecha": "2026-12-10",
   "dia": "Jueves",
@@ -289,6 +340,23 @@
   "distribuidora": "CentroSur",
   "consignacion": "40430",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T06",
+  "fecha": "2026-12-10",
+  "dia": "Jueves",
+  "horario": "15:00 a 18:00",
+  "tipo_trabajo": "Mantenimiento correctivo medio voltaje",
+  "zona_cortes": "0500500T06",
+  "sectores": "La Troncal - Paso Lateral Sector Voluntad de Dios",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40504",
+  "estado_origen": "1LE"
  },
  {
   "provincia": "AZUAY",
@@ -429,6 +497,40 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500040V03",
+  "fecha": "2026-12-11",
+  "dia": "Viernes",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Cambio de estructuras bajo voltaje/medio voltaje",
+  "zona_cortes": "0500040V03",
+  "sectores": "Avenida de las Américas - Bellavista - Cuenca",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40494",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V03",
+  "fecha": "2026-12-11",
+  "dia": "Viernes",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Cambio de estructuras bajo voltaje/medio voltaje",
+  "zona_cortes": "0500040V03",
+  "sectores": "Sector Universidad Católica - avenida de las Américas - parroquia Bellavista - Cuenca",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40495",
+  "estado_origen": "1PC"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500030V01",
   "fecha": "2026-12-11",
   "dia": "Viernes",
@@ -442,6 +544,23 @@
   "distribuidora": "CentroSur",
   "consignacion": "40499",
   "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500050V05",
+  "fecha": "2026-12-11",
+  "dia": "Viernes",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Mejora de redes medio voltaje",
+  "zona_cortes": "0500050V05",
+  "sectores": "Paseo del Salado y Manuela Cañizares - Colegio Borja",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40544",
+  "estado_origen": "1LE"
  },
  {
   "provincia": "AZUAY",
@@ -476,6 +595,23 @@
   "distribuidora": "CentroSur",
   "consignacion": "40476",
   "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500030V03",
+  "fecha": "2026-12-11",
+  "dia": "Viernes",
+  "horario": "11:15 a 12:15",
+  "tipo_trabajo": "Mejora de redes bajo voltaje",
+  "zona_cortes": "0500030V03",
+  "sectores": "10 de agosto frente a ETAPA",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40557",
+  "estado_origen": "1PC"
  },
  {
   "provincia": "AZUAY",
@@ -544,6 +680,23 @@
   "distribuidora": "CentroSur",
   "consignacion": "40423",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T04",
+  "fecha": "2026-12-11",
+  "dia": "Viernes",
+  "horario": "10:00 a 18:00",
+  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
+  "zona_cortes": "0500500T04",
+  "sectores": "La Troncal - Via a Puerto Inca - Pancho Negro",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40506",
+  "estado_origen": "1LE"
  },
  {
   "provincia": "CAÑAR",
