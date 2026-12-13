@@ -58,94 +58,202 @@
   "cnel-emergentes-santa-elena": {
    "pdfs": {
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-21.03.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"38ca2-64d7e59d6c81b\"|Sat, 21 Mar 2026 01:02:08 GMT|232610"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "94c67be9172bfaabdf0fba36c041b5232fe616a38117cc851a260a69f0c1ab43",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 21 de marzo de 2026",
+     "registros": 47,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69bdee10-38ca2\"|Sat, 21 Mar 2026 01:02:08 GMT|232610"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-20.03.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"381fb-64d689d6a6de3\"|Thu, 19 Mar 2026 23:06:13 GMT|229883"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "1275e3e6d93fe48883f14085dd19948c094db594a733ce824533071dba8351b0",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 20 de marzo de 2026",
+     "registros": 45,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69bc8165-381fb\"|Thu, 19 Mar 2026 23:06:13 GMT|229883"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-19.03.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"39492-64d5297ac048f\"|Wed, 18 Mar 2026 20:49:47 GMT|234642"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "7c36cb61d6c997a35fbf1615f8f01fdf76006379e88d33608a847a1db4837201",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 19 de marzo de 2026",
+     "registros": 47,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69bb0feb-39492\"|Wed, 18 Mar 2026 20:49:47 GMT|234642"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-18.03.26-NUEVO.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"3b74f-64d42c9c89aaf\"|Wed, 18 Mar 2026 01:58:28 GMT|243535"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "91cafd98f56fd69af9dae8f87d1b45c2b7b69e1cd22c679a5904a2e6bd3489c9",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 18 de marzo de 2026",
+     "registros": 47,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69ba06c4-3b74f\"|Wed, 18 Mar 2026 01:58:28 GMT|243535"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-17.03.26-NUEVO.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"394d6-64d3a6d113efc\"|Tue, 17 Mar 2026 15:59:53 GMT|234710"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "7b6c1605905e46467deaf82025455ddd44e4dd5d641eadc162bea6e18b56608b",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 17 de marzo de 2026",
+     "registros": 47,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69b97a79-394d6\"|Tue, 17 Mar 2026 15:59:53 GMT|234710"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/2-CRONOGRAMA-16.03.26-3.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"39e5b-64d19fb3e3f0a\"|Mon, 16 Mar 2026 01:17:24 GMT|237147"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "2d7002f709ffffcc50c4e5908ea9736d195d7037a5d019c4c69afb6f9116c495",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 16 de marzo de 2026",
+     "registros": 48,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69b75a24-39e5b\"|Mon, 16 Mar 2026 01:17:24 GMT|237147"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-15.03.26-NUEVO.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"385e4-64d07fdbfdc64\"|Sun, 15 Mar 2026 03:49:37 GMT|230884"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "2f6bf5a05050fa093b9310d04d695846a76a999a13e405a6620e35f00dcccb8b",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 15 de marzo de 2026",
+     "registros": 45,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69b62c51-385e4\"|Sun, 15 Mar 2026 03:49:37 GMT|230884"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-14.03.26-NUEVO.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"3aac1-64cfef5ecc017\"|Sat, 14 Mar 2026 17:03:11 GMT|240321"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "8727a8fc7aed9a4f34129c80690eef99d19cb712356828ad4ae4f0184f5f60a5",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 14 de marzo de 2026",
+     "registros": 45,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69b594cf-3aac1\"|Sat, 14 Mar 2026 17:03:11 GMT|240321"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-13.03.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"36cf6-64cd6c6fa337c\"|Thu, 12 Mar 2026 17:06:45 GMT|224502"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "30d4fd5a4316b4ea9d0e1c3cf00bc17a3576a767ed09af90e53e8a5fe6bb0497",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 13 de marzo de 2026",
+     "registros": 39,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69b2f2a5-36cf6\"|Thu, 12 Mar 2026 17:06:45 GMT|224502"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-12.03.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"344cc-64cc4f959f99a\"|Wed, 11 Mar 2026 19:52:20 GMT|214220"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "2e8f306b562bc253059c952d4e93a382cc94d032708b87fe5300da03514b6e05",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 12 de marzo de 2026",
+     "registros": 37,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69b1c7f4-344cc\"|Wed, 11 Mar 2026 19:52:20 GMT|214220"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-11.03.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"341d9-64cb0cb0c7158\"|Tue, 10 Mar 2026 19:47:44 GMT|213465"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "9627bbf4e1567dce5452ccbe6885d75806e356c1304944a06dcad469a7118f04",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 11 de marzo de 2026",
+     "registros": 37,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69b07560-341d9\"|Tue, 10 Mar 2026 19:47:44 GMT|213465"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-10.03.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"34a56-64c9dcb582989\"|Mon, 09 Mar 2026 21:07:45 GMT|215638"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "ae1cf27974dd36951f77a9563c98122e3c03467cedcaaf5c3748b244ad45b066",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 10 de marzo de 2026",
+     "registros": 37,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69af36a1-34a56\"|Mon, 09 Mar 2026 21:07:45 GMT|215638"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-09.03.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"36082-64c98ce01216f\"|Mon, 09 Mar 2026 15:10:35 GMT|221314"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "217b04a256b4cb81973baec312a00bf0d63e3addb52aaa603e538791bcfb00f5",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 9 de marzo de 2026",
+     "registros": 45,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69aee2eb-36082\"|Mon, 09 Mar 2026 15:10:35 GMT|221314"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-08.03.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"32bff-64c759aefde75\"|Sat, 07 Mar 2026 21:10:54 GMT|207871"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "4e8d4748336a41cf64d7804ca581babbb4efdb9c26fbbc141a396ff6c50528a6",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 8 de marzo de 2026",
+     "registros": 35,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69ac945e-32bff\"|Sat, 07 Mar 2026 21:10:54 GMT|207871"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-07.03.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"31377-64c66e28f125d\"|Sat, 07 Mar 2026 03:37:11 GMT|201591"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "9fc7f7ae73c5a4dbf0805ef122e01a0aca74e138441333b4e8f6c1aa5ec4e25e",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 7 de marzo de 2026",
+     "registros": 31,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69ab9d67-31377\"|Sat, 07 Mar 2026 03:37:11 GMT|201591"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/CRONOGRAMA-06.03.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"28ebb-64c66e24f9400\"|Sat, 07 Mar 2026 03:37:07 GMT|167611"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "d5f1f52905ec07162e04c0efb689308da0c8787d9f66714baf20c643c66ed63a",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 6 de marzo de 2026",
+     "registros": 9,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69ab9d63-28ebb\"|Sat, 07 Mar 2026 03:37:07 GMT|167611"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/STE-EDITABLE-CORTE-5-MARZO.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"309a9-64c3891b85d09\"|Wed, 04 Mar 2026 20:21:46 GMT|199081"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "c74412f603ae0195ae7d00f52ada5f89d1c586ebfaf74834f15957a5f4665e93",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 5 de marzo de 2026",
+     "registros": 32,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69a8945a-309a9\"|Wed, 04 Mar 2026 20:21:46 GMT|199081"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/03/STE-EDITABLE-CORTE-4-MARZO-1.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"32e7a-64c34bdfddc2a\"|Wed, 04 Mar 2026 15:47:49 GMT|208506"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "3b08d83b8902f390a8983039267eb9173d54195461182d3b0e13ef66e22ca05d",
+     "visto_en": "2026-12-12",
+     "titulo": "Planificación de horarios y sectores – 4 de marzo de 2026",
+     "registros": 35,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"69a85425-32e7a\"|Wed, 04 Mar 2026 15:47:49 GMT|208506"
     }
    },
    "inicializada": true,
@@ -154,34 +262,70 @@
   "cnel-emergentes-esmeraldas": {
    "pdfs": {
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/05/CRONOGRAMA-14.5.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"33955-651cd93db4818\"|Thu, 14 May 2026 21:14:11 GMT|211285"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "7ba15e415adee5326b7261f3e882f64ac57db229e0dd462af7c9b97f11182b2b",
+     "visto_en": "2026-12-12",
+     "titulo": "Cronogramas Disponibles",
+     "registros": 19,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"6a063b23-33955\"|Thu, 14 May 2026 21:14:11 GMT|211285"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/05/CRONOGRAMA-15.5.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"36f01-651dd20a537d4\"|Fri, 15 May 2026 15:47:17 GMT|225025"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "5d94b4de5969ef41a37bbe00ed97c1053a72a31e9fe4c78bd5f3de7d5408f700",
+     "visto_en": "2026-12-12",
+     "titulo": "",
+     "registros": 19,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"6a074005-36f01\"|Fri, 15 May 2026 15:47:17 GMT|225025"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/05/CRONOGRAMA-16.5.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"36e10-651e43a77d1f6\"|Sat, 16 May 2026 00:15:35 GMT|224784"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "c8eb64de3800eece30e0e32cdff701067a874cf85ffbea0e15479d8a8d4ad14c",
+     "visto_en": "2026-12-12",
+     "titulo": "",
+     "registros": 19,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"6a07b727-36e10\"|Sat, 16 May 2026 00:15:35 GMT|224784"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/05/CRONOGRAMA-17.5.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"36db8-652058a75adf7\"|Sun, 17 May 2026 16:00:11 GMT|224696"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "aa686d58dde92497a3ba7b1af35f02cf40d1fe1b52d125481643f105fe227300",
+     "visto_en": "2026-12-12",
+     "titulo": "",
+     "registros": 19,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"6a09e60b-36db8\"|Sun, 17 May 2026 16:00:11 GMT|224696"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/05/CRONOGRAMA-18.5.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"36e10-65207ac45b2e2\"|Sun, 17 May 2026 18:32:48 GMT|224784"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "c93f095a7c03dcd8377341ded404369ffc639c45d0ecb26a246ffe74e6a5b671",
+     "visto_en": "2026-12-12",
+     "titulo": "",
+     "registros": 19,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"6a0a09d0-36e10\"|Sun, 17 May 2026 18:32:48 GMT|224784"
     },
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/05/CRONOGRAMA-19.5.26.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"303ab-6521f0d89edf0\"|Mon, 18 May 2026 22:26:24 GMT|197547"
+     "estado": "ok",
+     "formato": "cnel_emergentes",
+     "sha256": "de1a9bcdd78d05e3fa7b2bff0ee950bbd3eff013c436eddf9518116b402fab6b",
+     "visto_en": "2026-12-12",
+     "titulo": "",
+     "registros": 12,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"6a0b9210-303ab\"|Mon, 18 May 2026 22:26:24 GMT|197547"
     }
    },
    "inicializada": true,
@@ -190,9 +334,15 @@
   "cnel-cenace": {
    "pdfs": {
     "https://www.cnelep.gob.ec/wp-content/uploads/2026/05/Corte-1.pdf": {
-     "estado": "linea_base",
-     "visto_en": "2026-10-14",
-     "firma": "\"dd5e-652597390eaad\"|Thu, 21 May 2026 20:06:44 GMT|56670"
+     "estado": "formato_desconocido",
+     "formato": "desconocido",
+     "sha256": "1ac71eaed732b65fb59d91185c786527a9747587fba2a27cebd9d7b9608377a8",
+     "visto_en": "2026-12-12",
+     "titulo": "",
+     "registros": 0,
+     "descartes": 0,
+     "reemplazado_en": "2026-12-12",
+     "firma": "\"6a0f65d4-dd5e\"|Thu, 21 May 2026 20:06:44 GMT|56670"
     }
    },
    "inicializada": true,
@@ -203,12 +353,12 @@
     "https://extranet.centrosur.gob.ec/PartesDiario/gob.ec.webtrabajosprogramados": {
      "estado": "ok",
      "formato": "centrosur_tabla",
-     "sha256": "6c4eb7d2c606a5d9cddefcc5c4ef3c7673a3c8f234f76fef018ce71cd58624e6",
-     "visto_en": "2026-12-11",
+     "sha256": "c6268a5712cfe2c477c68be05e8923c7e186294035ce381a721c6e502ed7fa55",
+     "visto_en": "2026-12-12",
      "registros": 38,
-     "filas_fuente": 45,
+     "filas_fuente": 44,
      "excluidas": 0,
-     "sin_canton": 7
+     "sin_canton": 5
     }
    },
    "inicializada": true,
@@ -393,7 +543,7 @@
    "vacia": null
   }
  },
- "dataset_sha256": "6c4eb7d2c606a5d9cddefcc5c4ef3c7673a3c8f234f76fef018ce71cd58624e6",
+ "dataset_sha256": "c6268a5712cfe2c477c68be05e8923c7e186294035ce381a721c6e502ed7fa55",
  "rechazado_sha256": "42c510a75fcf6dd62f582a407f59beb39df8449425e818c6bc70076000fc498a",
  "dataset_registros": 38,
  "pendiente_aprobacion": true
