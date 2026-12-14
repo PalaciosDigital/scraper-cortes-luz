@@ -2,23 +2,6 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
-  "alimentador": "0500120V01",
-  "fecha": "2026-12-13",
-  "dia": "Domingo",
-  "horario": "06:00 a 13:00",
-  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
-  "zona_cortes": "0500120V01",
-  "sectores": "Planta Austrogas - Cuenca - Llacao",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40534",
-  "estado_origen": "1PC"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
   "alimentador": "0500030V02",
   "fecha": "2026-12-14",
   "dia": "Lunes",
@@ -714,6 +697,125 @@
   ],
   "distribuidora": "CentroSur",
   "consignacion": "40526",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500030V01",
+  "fecha": "2026-12-17",
+  "dia": "Jueves",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje",
+  "zona_cortes": "0500030V01",
+  "sectores": "Santa Ana",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40516",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500050V06",
+  "fecha": "2026-12-17",
+  "dia": "Jueves",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Cambio de postes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500050V06",
+  "sectores": "Américas y Gloria Astudillo",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40542",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Girón",
+  "alimentador": "0500140V03",
+  "fecha": "2026-12-17",
+  "dia": "Jueves",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
+  "zona_cortes": "0500140V03",
+  "sectores": "Entrada a Rircay",
+  "cantones": [
+   "Girón"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40556",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Sígsig",
+  "alimentador": "0500130V03",
+  "fecha": "2026-12-17",
+  "dia": "Jueves",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500130V03",
+  "sectores": "Via Cuenca Giron Pasaje - Sector Redondel de Cumbe",
+  "cantones": [
+   "Sigsig"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40567",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T03",
+  "fecha": "2026-12-17",
+  "dia": "Jueves",
+  "horario": "08:30 a 10:30",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500500T03",
+  "sectores": "Calle Heroes de Verdeloma Mto. de Transformador 22061",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40528",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T03",
+  "fecha": "2026-12-17",
+  "dia": "Jueves",
+  "horario": "11:00 a 13:00",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500500T03",
+  "sectores": "Heroes de Verdeloma Mto. de Transformador 26544",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40529",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T03",
+  "fecha": "2026-12-17",
+  "dia": "Jueves",
+  "horario": "13:30 a 15:30",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500500T03",
+  "sectores": "Heroes de Verdeloma Mto. de Transformador 36807",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40536",
   "estado_origen": "1PR"
  }
 ]
