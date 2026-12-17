@@ -619,6 +619,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500040V03",
+  "fecha": "2026-12-18",
+  "dia": "Viernes",
+  "horario": "10:00 a 14:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje",
+  "zona_cortes": "0500040V03",
+  "sectores": "Sector María Auxiliadora - Sinincay - poste 312077R2",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40622",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500050V05",
   "fecha": "2026-12-18",
   "dia": "Viernes",
