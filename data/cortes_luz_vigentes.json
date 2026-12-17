@@ -155,6 +155,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500030V03",
+  "fecha": "2026-12-17",
+  "dia": "Jueves",
+  "horario": "13:00 a 15:00",
+  "tipo_trabajo": "Mejora de redes medio voltaje",
+  "zona_cortes": "0500030V03",
+  "sectores": "Miguel cordero Davila y Francisco Moscoso",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40657",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500030V02",
   "fecha": "2026-12-17",
   "dia": "Jueves",
@@ -443,5 +460,22 @@
   "distribuidora": "CentroSur",
   "consignacion": "40624",
   "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500080V05",
+  "fecha": "2026-12-19",
+  "dia": "Sábado",
+  "horario": "07:00 a 11:00",
+  "tipo_trabajo": "Optimización de tranformador",
+  "zona_cortes": "0500080V05",
+  "sectores": "Isabela Catolica y Av. 12 de Octubre",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40648",
+  "estado_origen": "1PC"
  }
 ]
