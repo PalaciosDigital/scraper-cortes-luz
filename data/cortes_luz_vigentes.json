@@ -189,6 +189,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500120V01",
+  "fecha": "2026-12-21",
+  "dia": "Lunes",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Construcción de redes bajo voltaje",
+  "zona_cortes": "0500120V01",
+  "sectores": "Nulti - Trafo 18071T",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40626",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500030V02",
   "fecha": "2026-12-21",
   "dia": "Lunes",
@@ -236,5 +253,22 @@
   "distribuidora": "CentroSur",
   "consignacion": "40595",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Gualaceo",
+  "alimentador": "0500150V03",
+  "fecha": "2026-12-21",
+  "dia": "Lunes",
+  "horario": "09:00 a 11:00",
+  "tipo_trabajo": "Cambio de estructuras bajo voltaje/medio voltaje",
+  "zona_cortes": "0500150V03",
+  "sectores": "Via Pununte",
+  "cantones": [
+   "Gualaceo"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40629",
+  "estado_origen": "1EM"
  }
 ]
