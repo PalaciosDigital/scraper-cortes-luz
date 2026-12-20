@@ -2,23 +2,6 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
-  "alimentador": "0500080V05",
-  "fecha": "2026-12-19",
-  "dia": "Sábado",
-  "horario": "07:00 a 11:00",
-  "tipo_trabajo": "Optimización de tranformador",
-  "zona_cortes": "0500080V05",
-  "sectores": "Isabela Catolica y Av. 12 de Octubre",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40648",
-  "estado_origen": "1PC"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
   "alimentador": "0500080V01",
   "fecha": "2026-12-21",
   "dia": "Lunes",
@@ -474,6 +457,281 @@
   ],
   "distribuidora": "CentroSur",
   "consignacion": "40632",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500030V05",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "08:30 a 10:30",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500030V05",
+  "sectores": "JOSE JOAQUIN DE OLMEDO Y AV. HURTADO DE MENDOZA - poste 48998",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40459",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500050V07",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "08:30 a 12:30",
+  "tipo_trabajo": "Mejora de redes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500050V07",
+  "sectores": "Sector Hacienda San José - parroquia San Joaquín",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40652",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500030V01",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500030V01",
+  "sectores": "El Valle centro",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40643",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V07",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500040V07",
+  "sectores": "Sector San Silvestre - Hermano Miguel - Cuenca",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40658",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500120V01",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500120V01",
+  "sectores": "Jadan-bayshum",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40659",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500050V05",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "10:00 a 14:00",
+  "tipo_trabajo": "Cambio de poste de medio voltaje",
+  "zona_cortes": "0500050V05",
+  "sectores": "Parroquia Chaucha - Sector Polo",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40617",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V03",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "10:00 a 14:00",
+  "tipo_trabajo": "Cambio de postes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500040V03",
+  "sectores": "Sinincay - Cuenca",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40665",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V07",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "13:00 a 15:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500040V07",
+  "sectores": "Sector San Miguel - Machángara - Cuenca",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40666",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500120V01",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "13:00 a 17:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500120V01",
+  "sectores": "Jadan-bayshum",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40660",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Girón",
+  "alimentador": "0500140V03",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500140V03",
+  "sectores": "Tuncay - Mospoto",
+  "cantones": [
+   "Girón"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40672",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Nabón - Santa Isabel",
+  "alimentador": "0500140V04",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "13:00 a 15:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500140V04",
+  "sectores": "Portobelo Chico Abdon Calderon Carpeta L8585",
+  "cantones": [
+   "Nabón",
+   "Santa Isabel"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40671",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Pucará - Santa Isabel",
+  "alimentador": "0500140V01",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "09:00 a 12:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500140V01",
+  "sectores": "Puente Loma Santa Isabel Carpeta E14712",
+  "cantones": [
+   "Pucará",
+   "Santa Isabel"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40670",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Pucará - Santa Isabel",
+  "alimentador": "0500140V01",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "11:00 a 13:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500140V01",
+  "sectores": "El Porton Perteneciente al Proyecto L8540 Parroquia Abdon Calderon",
+  "cantones": [
+   "Pucará",
+   "Santa Isabel"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40560",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T03",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "08:30 a 10:30",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500500T03",
+  "sectores": "Artesano y Alfonso Andrade Trafo 32900",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40633",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T03",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "10:30 a 12:30",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500500T03",
+  "sectores": "San Pablo y Alfonso Andrade Trafo 30304",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40635",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T03",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "13:00 a 15:30",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500500T03",
+  "sectores": "Alfonso Andrade y Velasco Trafo 22345",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40636",
   "estado_origen": "1PR"
  }
 ]
