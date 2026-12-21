@@ -496,6 +496,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500040V07",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "09:00 a 11:00",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500040V07",
+  "sectores": "Sector Unidad Educativa Chiquintad - poste 320593",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40685",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500030V01",
   "fecha": "2026-12-23",
   "dia": "Miércoles",
@@ -581,6 +598,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500040V02",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "10:30 a 12:30",
+  "tipo_trabajo": "Mantenimiento correctivo medio voltaje",
+  "zona_cortes": "0500040V02",
+  "sectores": "Av. de las Américas y González Suárez - transformador 4515 - poste 286779",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40677",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500040V07",
   "fecha": "2026-12-23",
   "dia": "Miércoles",
@@ -594,6 +628,23 @@
   "distribuidora": "CentroSur",
   "consignacion": "40666",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V04",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "13:00 a 15:30",
+  "tipo_trabajo": "Mantenimiento correctivo bajo voltaje",
+  "zona_cortes": "0500040V04",
+  "sectores": "Av. de las Américas - sector Turuhuayco - poste de trabajo 249705 - transformador 30000 en poste 463966",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40678",
+  "estado_origen": "1EM"
  },
  {
   "provincia": "AZUAY",
@@ -685,6 +736,42 @@
  },
  {
   "provincia": "CAÑAR",
+  "canton": "Azogues - Biblián",
+  "alimentador": "0500090V01",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "09:00 a 12:00",
+  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
+  "zona_cortes": "0500090V01",
+  "sectores": "Biblian",
+  "cantones": [
+   "Azogues",
+   "Biblián"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40680",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "Azogues - Biblián",
+  "alimentador": "0500090V01",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "12:30 a 15:30",
+  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
+  "zona_cortes": "0500090V01",
+  "sectores": "Biblian",
+  "cantones": [
+   "Azogues",
+   "Biblián"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40681",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "CAÑAR",
   "canton": "La Troncal",
   "alimentador": "0500500T03",
   "fecha": "2026-12-23",
@@ -733,6 +820,40 @@
   "distribuidora": "CentroSur",
   "consignacion": "40636",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V02",
+  "fecha": "2026-12-24",
+  "dia": "Jueves",
+  "horario": "07:00 a 13:00",
+  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
+  "zona_cortes": "0500040V02",
+  "sectores": "Calle Vieja",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40688",
+  "estado_origen": "1PC"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500070V03",
+  "fecha": "2026-12-24",
+  "dia": "Jueves",
+  "horario": "09:00 a 15:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500070V03",
+  "sectores": "Llacao - poste 608700",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40679",
+  "estado_origen": "1EM"
  },
  {
   "provincia": "CAÑAR",
