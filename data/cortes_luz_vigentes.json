@@ -223,6 +223,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500170V01",
+  "fecha": "2026-12-22",
+  "dia": "Martes",
+  "horario": "10:00 a 14:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500170V01",
+  "sectores": "Calle de los ladrilleros y De los adobes",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40692",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500030V05",
   "fecha": "2026-12-22",
   "dia": "Martes",
@@ -253,6 +270,23 @@
   "distribuidora": "CentroSur",
   "consignacion": "40627",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500050V05",
+  "fecha": "2026-12-22",
+  "dia": "Martes",
+  "horario": "10:30 a 14:30",
+  "tipo_trabajo": "Cambio de postes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500050V05",
+  "sectores": "Calle Canton Joya de los Sachas y Canton Pindal",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40699",
+  "estado_origen": "1LE"
  },
  {
   "provincia": "AZUAY",
