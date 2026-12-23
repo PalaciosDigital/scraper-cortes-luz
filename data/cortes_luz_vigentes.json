@@ -581,6 +581,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500030V02",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles",
+  "horario": "12:30 a 16:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje",
+  "zona_cortes": "0500030V02",
+  "sectores": "Calle De la OEA - frente a la Coordinación del Ministerio de Educación - transformador 20114 - poste 528447R1. Cuenca - parroquia Monay",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40713",
+  "estado_origen": "2EI"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500040V07",
   "fecha": "2026-12-23",
   "dia": "Miércoles",
