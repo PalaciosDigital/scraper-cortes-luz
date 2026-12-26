@@ -151,5 +151,161 @@
   "distribuidora": "CentroSur",
   "consignacion": "40698",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V03",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "09:00 a 12:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje",
+  "zona_cortes": "0500040V03",
+  "sectores": "Av. del Chofer y Juan de Salazar de Villasante - Bellavista",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40748",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V04",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Reubicación de poste bajo voltaje/medio voltaje",
+  "zona_cortes": "0500040V04",
+  "sectores": "Calle Carlos Ortiz - sector Parque de Los Gitanos - poste 381329. Cuenca - parroquia El Vecino",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40710",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500080V04",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje",
+  "zona_cortes": "0500080V04",
+  "sectores": "San Isidro El Valle",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40740",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500070V03",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "09:00 a 15:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500070V03",
+  "sectores": "Llacao - poste 608700",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40735",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500120V01",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "10:00 a 12:00",
+  "tipo_trabajo": "Reubicación de poste bajo voltaje",
+  "zona_cortes": "0500120V01",
+  "sectores": "Centro Parroquial de San Cristóbal - Paute",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40757",
+  "estado_origen": "2EI"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Nabón - Santa Isabel",
+  "alimentador": "0500140V04",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "11:00 a 15:00",
+  "tipo_trabajo": "Mejora de redes medio voltaje",
+  "zona_cortes": "0500140V04",
+  "sectores": "La Dolorosa de Chuqui Proyecto E14728",
+  "cantones": [
+   "Nabón",
+   "Santa Isabel"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40687",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Pucará - Santa Isabel",
+  "alimentador": "0500140V01",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "12:00 a 15:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500140V01",
+  "sectores": "Lacay Bajo Carpeta L-8705",
+  "cantones": [
+   "Pucará",
+   "Santa Isabel"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40722",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "Azogues - Biblián",
+  "alimentador": "0500090V01",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500090V01",
+  "sectores": "Cuitun",
+  "cantones": [
+   "Azogues",
+   "Biblián"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40702",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T04",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "08:00 a 12:00",
+  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
+  "zona_cortes": "0500500T04",
+  "sectores": "La Troncal Subestacion 50",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40700",
+  "estado_origen": "1PR"
  }
 ]
