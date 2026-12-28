@@ -479,5 +479,39 @@
   "distribuidora": "CentroSur",
   "consignacion": "40754",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500120V01",
+  "fecha": "2026-12-31",
+  "dia": "Jueves",
+  "horario": "09:00 a 12:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500120V01",
+  "sectores": "Vía a Jadán - Jadan",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40751",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500120V01",
+  "fecha": "2026-12-31",
+  "dia": "Jueves",
+  "horario": "13:00 a 17:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500120V01",
+  "sectores": "Vía a Jadán - Zhidmad - Jadan",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40752",
+  "estado_origen": "1PR"
  }
 ]
