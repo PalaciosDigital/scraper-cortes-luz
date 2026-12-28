@@ -70,6 +70,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500030V03",
+  "fecha": "2026-12-28",
+  "dia": "Lunes",
+  "horario": "12:00 a 13:00",
+  "tipo_trabajo": "Mejora de redes medio voltaje",
+  "zona_cortes": "0500030V03",
+  "sectores": "Miguel Cordero y Roberto Crespo Estadio",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40758",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500040V07",
   "fecha": "2026-12-28",
   "dia": "Lunes",
@@ -292,6 +309,40 @@
   "estado_origen": "1PR"
  },
  {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T03",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "14:00 a 16:00",
+  "tipo_trabajo": "Mejora de redes bajo voltaje/medio voltaje",
+  "zona_cortes": "0500500T03",
+  "sectores": "La Troncal - Av. Alfonso Andrade y Calle del Artesano",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40755",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "La Troncal",
+  "alimentador": "0500500T03",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "14:00 a 16:00",
+  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
+  "zona_cortes": "0500500T03",
+  "sectores": "La Troncal Av. Alfonso Andrade y Calle del Artesano",
+  "cantones": [
+   "La Troncal"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40756",
+  "estado_origen": "1EM"
+ },
+ {
   "provincia": "AZUAY",
   "canton": "Cuenca",
   "alimentador": "0500050V10",
@@ -396,6 +447,23 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
+  "alimentador": "0500040V07",
+  "fecha": "2026-12-30",
+  "dia": "Miércoles",
+  "horario": "10:40 a 12:40",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500040V07",
+  "sectores": "Sector Unidad Educativa Chiquintad - poste 320593",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40762",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
   "alimentador": "0500070V03",
   "fecha": "2026-12-30",
   "dia": "Miércoles",
@@ -496,6 +564,23 @@
   "distribuidora": "CentroSur",
   "consignacion": "40751",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V07",
+  "fecha": "2026-12-31",
+  "dia": "Jueves",
+  "horario": "10:00 a 14:00",
+  "tipo_trabajo": "Cambio de poste de medio voltaje",
+  "zona_cortes": "0500040V07",
+  "sectores": "Chiquintad",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40765",
+  "estado_origen": "1EM"
  },
  {
   "provincia": "AZUAY",
