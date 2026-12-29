@@ -2,159 +2,6 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
-  "alimentador": "0500080V01",
-  "fecha": "2026-12-28",
-  "dia": "Lunes",
-  "horario": "09:00 a 13:00",
-  "tipo_trabajo": "Mejora de redes bajo voltaje/medio voltaje",
-  "zona_cortes": "0500080V01",
-  "sectores": "Parque de las Candelas",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40647",
-  "estado_origen": "1LE"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500040V04",
-  "fecha": "2026-12-28",
-  "dia": "Lunes",
-  "horario": "09:00 a 13:00",
-  "tipo_trabajo": "Mejora de redes medio voltaje",
-  "zona_cortes": "0500040V04",
-  "sectores": "Sebastián de Benalcázar y El Chorro - postes 271587 y 271624. Cuenca - Totoracocha",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40686",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500170V03",
-  "fecha": "2026-12-28",
-  "dia": "Lunes",
-  "horario": "09:00 a 13:00",
-  "tipo_trabajo": "Cambio de postes bajo voltaje/medio voltaje",
-  "zona_cortes": "0500170V03",
-  "sectores": "Calle sin nombre",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40708",
-  "estado_origen": "1EM"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500120V01",
-  "fecha": "2026-12-28",
-  "dia": "Lunes",
-  "horario": "10:00 a 14:00",
-  "tipo_trabajo": "Construcción de redes medio voltaje",
-  "zona_cortes": "0500120V01",
-  "sectores": "Vía Panamericana - Sector El Descanso",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40711",
-  "estado_origen": "1PC"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500030V03",
-  "fecha": "2026-12-28",
-  "dia": "Lunes",
-  "horario": "12:00 a 13:00",
-  "tipo_trabajo": "Mejora de redes medio voltaje",
-  "zona_cortes": "0500030V03",
-  "sectores": "Miguel Cordero y Roberto Crespo Estadio",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40758",
-  "estado_origen": "1LE"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500040V07",
-  "fecha": "2026-12-28",
-  "dia": "Lunes",
-  "horario": "13:00 a 15:00",
-  "tipo_trabajo": "Construcción de redes medio voltaje",
-  "zona_cortes": "0500040V07",
-  "sectores": "Sector San Miguel - Machángara - Cuenca",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40726",
-  "estado_origen": "1EM"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500080V01",
-  "fecha": "2026-12-28",
-  "dia": "Lunes",
-  "horario": "13:00 a 15:00",
-  "tipo_trabajo": "Mejora de redes medio voltaje",
-  "zona_cortes": "0500080V01",
-  "sectores": "Miguel Diaz y Remigio Crespo",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40732",
-  "estado_origen": "1LE"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500170V03",
-  "fecha": "2026-12-28",
-  "dia": "Lunes",
-  "horario": "14:00 a 18:00",
-  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
-  "zona_cortes": "0500170V03",
-  "sectores": "Calle César Andrade",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40709",
-  "estado_origen": "1EM"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Girón",
-  "alimentador": "0500140V03",
-  "fecha": "2026-12-28",
-  "dia": "Lunes",
-  "horario": "12:00 a 15:00",
-  "tipo_trabajo": "Cambio de postes bajo voltaje/medio voltaje",
-  "zona_cortes": "0500140V03",
-  "sectores": "Cooperativa Lentag - Sector Sub estación 14",
-  "cantones": [
-   "Girón"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40698",
-  "estado_origen": "1PR"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
   "alimentador": "0500040V03",
   "fecha": "2026-12-29",
   "dia": "Martes",
@@ -239,6 +86,57 @@
  },
  {
   "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500040V03",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "12:00 a 15:00",
+  "tipo_trabajo": "Reubicación de poste medio voltaje",
+  "zona_cortes": "0500040V03",
+  "sectores": "Avenida del Chofer y Avenida Abelardo J. Andrade - Bellavista - Cuenca",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40773",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500120V01",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "12:00 a 16:00",
+  "tipo_trabajo": "Cambio de estructuras bajo voltaje/medio voltaje",
+  "zona_cortes": "0500120V01",
+  "sectores": "Panamericana norte - ref. Austrogas",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40761",
+  "estado_origen": "1PC"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500030V03",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "15:00 a 17:00",
+  "tipo_trabajo": "Mejora de redes medio voltaje",
+  "zona_cortes": "0500030V03",
+  "sectores": "Miguel Cordero y Roberto Crespo Estadio",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40772",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
   "canton": "Nabón - Santa Isabel",
   "alimentador": "0500140V04",
   "fecha": "2026-12-29",
@@ -274,6 +172,40 @@
   "estado_origen": "1PR"
  },
  {
+  "provincia": "AZUAY",
+  "canton": "Sígsig",
+  "alimentador": "0500130V03",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "10:00 a 12:00",
+  "tipo_trabajo": "Mantenimiento correctivo medio voltaje",
+  "zona_cortes": "0500130V03",
+  "sectores": "Panamericana Sur Entrada al Ecoparque Chaullayacu",
+  "cantones": [
+   "Sigsig"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40767",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Sígsig",
+  "alimentador": "0500130V03",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "13:00 a 16:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500130V03",
+  "sectores": "Via Cuenca Giron Pasaje - Entrada a Via Vellavista - Zhizho",
+  "cantones": [
+   "Sigsig"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40768",
+  "estado_origen": "1LE"
+ },
+ {
   "provincia": "CAÑAR",
   "canton": "Azogues - Biblián",
   "alimentador": "0500090V01",
@@ -290,6 +222,24 @@
   "distribuidora": "CentroSur",
   "consignacion": "40702",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "Azogues - Biblián",
+  "alimentador": "0500090V01",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "09:15 a 11:00",
+  "tipo_trabajo": "Mantenimiento correctivo medio voltaje",
+  "zona_cortes": "0500090V01",
+  "sectores": "Papaloma de la Natividad y Via Cuitun Bajo",
+  "cantones": [
+   "Azogues",
+   "Biblián"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40763",
+  "estado_origen": "1LE"
  },
  {
   "provincia": "CAÑAR",
@@ -533,6 +483,24 @@
  },
  {
   "provincia": "CAÑAR",
+  "canton": "Azogues - Biblián",
+  "alimentador": "0500090V01",
+  "fecha": "2026-12-30",
+  "dia": "Miércoles",
+  "horario": "15:00 a 16:00",
+  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
+  "zona_cortes": "0500090V01",
+  "sectores": "Biblian",
+  "cantones": [
+   "Azogues",
+   "Biblián"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40769",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "CAÑAR",
   "canton": "La Troncal",
   "alimentador": "0500500T06",
   "fecha": "2026-12-30",
@@ -598,5 +566,23 @@
   "distribuidora": "CentroSur",
   "consignacion": "40752",
   "estado_origen": "1PR"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "Azogues - Biblián",
+  "alimentador": "0500090V01",
+  "fecha": "2026-12-31",
+  "dia": "Jueves",
+  "horario": "09:00 a 12:00",
+  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
+  "zona_cortes": "0500090V01",
+  "sectores": "Biblian",
+  "cantones": [
+   "Azogues",
+   "Biblián"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40770",
+  "estado_origen": "1EM"
  }
 ]
