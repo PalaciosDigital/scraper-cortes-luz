@@ -243,6 +243,24 @@
  },
  {
   "provincia": "CAÑAR",
+  "canton": "Azogues - Biblián",
+  "alimentador": "0500090V01",
+  "fecha": "2026-12-29",
+  "dia": "Martes",
+  "horario": "16:10 a 18:10",
+  "tipo_trabajo": "Mejora de redes medio voltaje",
+  "zona_cortes": "0500090V01",
+  "sectores": "Sector la Salle",
+  "cantones": [
+   "Azogues",
+   "Biblián"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40764",
+  "estado_origen": "1LE"
+ },
+ {
+  "provincia": "CAÑAR",
   "canton": "La Troncal",
   "alimentador": "0500500T04",
   "fecha": "2026-12-29",
@@ -583,6 +601,24 @@
   ],
   "distribuidora": "CentroSur",
   "consignacion": "40770",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "CAÑAR",
+  "canton": "Azogues - Biblián",
+  "alimentador": "0500090V01",
+  "fecha": "2026-12-31",
+  "dia": "Jueves",
+  "horario": "12:30 a 15:30",
+  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
+  "zona_cortes": "0500090V01",
+  "sectores": "Biblian",
+  "cantones": [
+   "Azogues",
+   "Biblián"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40771",
   "estado_origen": "1EM"
  }
 ]

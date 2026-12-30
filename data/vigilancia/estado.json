@@ -3,57 +3,57 @@
   "cnel-programados-bolivar": {
    "pdfs": {},
    "inicializada": true,
-   "vacia": true
+   "vacia": false
   },
   "cnel-programados-eloro": {
    "pdfs": {},
    "inicializada": true,
-   "vacia": true
+   "vacia": false
   },
   "cnel-programados-esmeralda": {
    "pdfs": {},
    "inicializada": true,
-   "vacia": true
+   "vacia": false
   },
   "cnel-programados-guayaquil": {
    "pdfs": {},
    "inicializada": true,
-   "vacia": true
+   "vacia": false
   },
   "cnel-programados-guayaslosrios": {
    "pdfs": {},
    "inicializada": true,
-   "vacia": true
+   "vacia": false
   },
   "cnel-programados-losrios": {
    "pdfs": {},
    "inicializada": true,
-   "vacia": true
+   "vacia": false
   },
   "cnel-programados-manabi": {
    "pdfs": {},
    "inicializada": true,
-   "vacia": true
+   "vacia": false
   },
   "cnel-programados-milagro": {
    "pdfs": {},
    "inicializada": true,
-   "vacia": true
+   "vacia": false
   },
   "cnel-programados-santaelena": {
    "pdfs": {},
    "inicializada": true,
-   "vacia": true
+   "vacia": false
   },
   "cnel-programados-santodomingo": {
    "pdfs": {},
    "inicializada": true,
-   "vacia": true
+   "vacia": false
   },
   "cnel-programados-sucumbios": {
    "pdfs": {},
    "inicializada": true,
-   "vacia": true
+   "vacia": false
   },
   "cnel-emergentes-santa-elena": {
    "pdfs": {
@@ -353,10 +353,10 @@
     "https://extranet.centrosur.gob.ec/PartesDiario/gob.ec.webtrabajosprogramados": {
      "estado": "ok",
      "formato": "centrosur_tabla",
-     "sha256": "5c58dbecc67c83aa48d2bfea96e55effdb0538be1b8ccbf0299ec0f9ddd6d6a2",
+     "sha256": "4091dbc6b8508e47cf5ef5a2ccec3fa8edc669e4783dbb2b6911d8631d1bdcf7",
      "visto_en": "2026-12-29",
-     "registros": 34,
-     "filas_fuente": 41,
+     "registros": 36,
+     "filas_fuente": 43,
      "excluidas": 0,
      "sin_canton": 5
     }
@@ -543,8 +543,8 @@
    "vacia": null
   }
  },
- "dataset_sha256": "5c58dbecc67c83aa48d2bfea96e55effdb0538be1b8ccbf0299ec0f9ddd6d6a2",
+ "dataset_sha256": "4091dbc6b8508e47cf5ef5a2ccec3fa8edc669e4783dbb2b6911d8631d1bdcf7",
  "rechazado_sha256": "42c510a75fcf6dd62f582a407f59beb39df8449425e818c6bc70076000fc498a",
- "dataset_registros": 34,
+ "dataset_registros": 36,
  "pendiente_aprobacion": true
 }
