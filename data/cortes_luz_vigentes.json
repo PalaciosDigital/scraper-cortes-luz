@@ -2,122 +2,154 @@
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
-  "alimentador": "0500030V03",
-  "fecha": "2026-12-31",
-  "dia": "Jueves",
-  "horario": "07:15 a 12:00",
-  "tipo_trabajo": "Mejora de redes bajo voltaje/medio voltaje",
-  "zona_cortes": "0500030V03",
-  "sectores": "Miguel Cordero y Francisco Moscoso",
+  "alimentador": "0500030V02",
+  "fecha": "2027-01-04",
+  "dia": "Lunes",
+  "horario": "09:00 a 12:30",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500030V02",
+  "sectores": "TEOTIHUACAN Y NASCAR 3802 - poste 20292",
   "cantones": [
    "Cuenca"
   ],
   "distribuidora": "CentroSur",
-  "consignacion": "40789",
-  "estado_origen": "1LE"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500120V01",
-  "fecha": "2026-12-31",
-  "dia": "Jueves",
-  "horario": "09:00 a 12:00",
-  "tipo_trabajo": "Construcción de redes medio voltaje",
-  "zona_cortes": "0500120V01",
-  "sectores": "Vía a Jadán - Jadan",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40751",
-  "estado_origen": "1PR"
+  "consignacion": "40783",
+  "estado_origen": "1EM"
  },
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
   "alimentador": "0500030V01",
-  "fecha": "2026-12-31",
-  "dia": "Jueves",
-  "horario": "09:45 a 12:00",
-  "tipo_trabajo": "Mejora de redes bajo voltaje/medio voltaje",
+  "fecha": "2027-01-04",
+  "dia": "Lunes",
+  "horario": "09:00 a 13:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
   "zona_cortes": "0500030V01",
-  "sectores": "Via Monay Paccha",
+  "sectores": "Vía a Jadán - Zhidmad - Jadán",
   "cantones": [
    "Cuenca"
   ],
   "distribuidora": "CentroSur",
-  "consignacion": "40800",
-  "estado_origen": "1LE"
- },
- {
-  "provincia": "AZUAY",
-  "canton": "Cuenca",
-  "alimentador": "0500040V07",
-  "fecha": "2026-12-31",
-  "dia": "Jueves",
-  "horario": "10:00 a 14:00",
-  "tipo_trabajo": "Cambio de poste de medio voltaje",
-  "zona_cortes": "0500040V07",
-  "sectores": "Chiquintad",
-  "cantones": [
-   "Cuenca"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40765",
+  "consignacion": "40780",
   "estado_origen": "1EM"
  },
  {
   "provincia": "AZUAY",
   "canton": "Cuenca",
-  "alimentador": "0500120V01",
-  "fecha": "2026-12-31",
-  "dia": "Jueves",
-  "horario": "13:00 a 17:00",
-  "tipo_trabajo": "Construcción de redes medio voltaje",
-  "zona_cortes": "0500120V01",
-  "sectores": "Vía a Jadán - Zhidmad - Jadan",
+  "alimentador": "0500030V05",
+  "fecha": "2027-01-04",
+  "dia": "Lunes",
+  "horario": "13:00 a 15:30",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500030V05",
+  "sectores": "JOSE JOAQUIN DE OLMEDO Y AV. HURTADO DE MENDOZA - poste 70090",
   "cantones": [
    "Cuenca"
   ],
   "distribuidora": "CentroSur",
-  "consignacion": "40752",
+  "consignacion": "40784",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "MORONA SANTIAGO",
+  "canton": "Morona",
+  "alimentador": "0500210V07",
+  "fecha": "2027-01-04",
+  "dia": "Lunes",
+  "horario": "08:30 a 09:30",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500210V07",
+  "sectores": "Troncal Amazónica y calle S/N",
+  "cantones": [
+   "Morona"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40766",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500030V02",
+  "fecha": "2027-01-05",
+  "dia": "Martes",
+  "horario": "09:00 a 12:30",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500030V02",
+  "sectores": "REFERENCIA CERCANA: Av. Max Uhle / Gral. Artigas. TRAFO 25340",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40795",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500070V03",
+  "fecha": "2027-01-05",
+  "dia": "Martes",
+  "horario": "09:00 a 15:00",
+  "tipo_trabajo": "Construcción de redes medio voltaje",
+  "zona_cortes": "0500070V03",
+  "sectores": "Llacao - poste 608700",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40785",
+  "estado_origen": "1EM"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500080V03",
+  "fecha": "2027-01-05",
+  "dia": "Martes",
+  "horario": "11:15 a 15:15",
+  "tipo_trabajo": "Cambio de poste de bajo voltaje",
+  "zona_cortes": "0500080V03",
+  "sectores": "Via Tarui Gullanzhapa Turi - Sector Zoologico de Tarqui",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40792",
+  "estado_origen": "1PR"
+ },
+ {
+  "provincia": "AZUAY",
+  "canton": "Cuenca",
+  "alimentador": "0500030V02",
+  "fecha": "2027-01-05",
+  "dia": "Martes",
+  "horario": "13:00 a 15:30",
+  "tipo_trabajo": "Mantenimiento preventivo bajo voltaje",
+  "zona_cortes": "0500030V02",
+  "sectores": "REFERENCIA CERCANA: Av. Max Uhle / Gral. Artigas. TRAFO 5807",
+  "cantones": [
+   "Cuenca"
+  ],
+  "distribuidora": "CentroSur",
+  "consignacion": "40793",
   "estado_origen": "1PR"
  },
  {
   "provincia": "CAÑAR",
-  "canton": "Azogues - Biblián",
-  "alimentador": "0500090V01",
-  "fecha": "2026-12-31",
-  "dia": "Jueves",
-  "horario": "09:00 a 12:00",
-  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
-  "zona_cortes": "0500090V01",
-  "sectores": "Biblian",
+  "canton": "Suscal",
+  "alimentador": "0500180V03",
+  "fecha": "2027-01-05",
+  "dia": "Martes",
+  "horario": "10:00 a 14:00",
+  "tipo_trabajo": "Cambio de estructuras bajo voltaje/medio voltaje",
+  "zona_cortes": "0500180V03",
+  "sectores": "Suscal",
   "cantones": [
-   "Azogues",
-   "Biblián"
+   "Suscal"
   ],
   "distribuidora": "CentroSur",
-  "consignacion": "40770",
-  "estado_origen": "1EM"
- },
- {
-  "provincia": "CAÑAR",
-  "canton": "Azogues - Biblián",
-  "alimentador": "0500090V01",
-  "fecha": "2026-12-31",
-  "dia": "Jueves",
-  "horario": "12:30 a 15:30",
-  "tipo_trabajo": "Mantenimiento preventivo medio voltaje",
-  "zona_cortes": "0500090V01",
-  "sectores": "Biblian",
-  "cantones": [
-   "Azogues",
-   "Biblián"
-  ],
-  "distribuidora": "CentroSur",
-  "consignacion": "40771",
-  "estado_origen": "1EM"
+  "consignacion": "40741",
+  "estado_origen": "1PR"
  }
 ]
